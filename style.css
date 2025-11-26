@@ -1,0 +1,268 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #34495e;
+  /* cor de fundo temporária */
+}
+
+.navbar {
+  height: 70px;
+  background-color: #2c3e50;
+  display: flex;
+  justify-content: space-between;
+  /* nome à esquerda, links à direita */
+  align-items: center;
+  margin: 0 85px;
+  /* distância de 85px das laterais */
+  padding: 0 20px;
+  /* espaço interno extra opcional */
+  color: white;
+  background-color: #2c3e50;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.navbar h1 {
+  margin: 0;
+}
+
+.navbar nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  /* nome à esquerda, links à direita */
+  align-items: center;
+  width: 100%;
+  /* ocupa toda a largura da navbar */
+}
+
+.navbar nav {
+  display: flex;
+  gap: 20px;
+  /* espaço entre os links */
+}
+
+.bloco-grande {
+  width: 538px;
+  height: 247px;
+  background-color: #2c3e50;
+  position: relative;
+  margin-left: 178px;
+  /* distância da esquerda */
+  margin-top: 201px;
+  /* distância do topo da tela */
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.bloco-pequeno {
+  width: 492px;
+  height: 154px;
+  background-color: #2c3e50;
+  position: absolute;
+  /* posicionamento dentro do bloco grande */
+  top
+}
+
+.bloco-pequeno .nome {
+  font-size: 44px;
+  font-weight: 800;
+  /* extra bold */
+  margin: 0 0 10px 0;
+  color: #ffffff;
+  /* branco */
+  text-shadow: 2px 2px 0 #000000;
+}
+
+.bloco-pequeno .descricao {
+  font-size: 14px;
+  font-weight: 400;
+  /* regular */
+  margin: 0;
+  color: #ffffff;
+  /* branco */
+}
+
+.bloco-pequeno .nome,
+.bloco-pequeno .descricao {
+  position: relative;
+  left: 5px;
+  /* desloca 5px para a direita, ou use negativo para a esquerda */
+}
+
+.bloco-botoes {
+  height: 60px;
+  background-color: #2c3e50;
+  position: fixed;
+  /* fixa na tela */
+  bottom: 45px;
+  /* distância da parte de baixo */
+  left: 180px;
+  /* distância da esquerda */
+  right: 180px;
+  /* distância da direita */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 8px;
+  z-index: 100;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  /* fica acima de outros elementos */
+}
+
+.bloco-botoes button {
+  width: 150px;
+  height: 40px;
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.bloco-botoes button:hover {
+  background-color: #d35400;
+}
+
+.foto-perfil {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  position: absolute;
+  top: 201px;
+  /* mesma altura do topo do bloco grande */
+  right: 180px;
+  /* distância da direita */
+  object-fit: cover;
+}
+
+.projeto {
+  width: 80%;
+  max-width: 800px;
+  margin: 150px auto 50px auto;
+  /* centraliza e afasta do topo */
+  background-color: #2c3e50;
+  /* mesma cor do navbar e blocos */
+  color: #ffffff;
+  /* textos brancos */
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.projeto h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.projeto img {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.projeto p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.projeto a {
+  color: #e67e22;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.projeto a:hover {
+  color: #d35400;
+  text-decoration: underline;
+}
+@media (max-width: 768px) {
+  /* Navbar */
+  .navbar {
+    margin: 0 10px;
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+
+  .navbar .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navbar nav {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  /* Bloco grande */
+  .bloco-grande {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    height: auto;
+  }
+
+  /* Bloco pequeno dentro do bloco grande */
+  .bloco-pequeno {
+    width: 95%;
+    position: relative;
+    top: 0;
+    left: 0;
+  }
+
+  .bloco-pequeno .nome {
+    font-size: 28px;
+  }
+
+  .bloco-pequeno .descricao {
+    font-size: 12px;
+  }
+
+  /* Foto de perfil */
+  .foto-perfil {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: 20px auto;
+    top: 0;
+    right: 0;
+  }
+
+  /* Bloco de botões */
+  .bloco-botoes {
+    position: relative;
+    bottom: 0;
+    left: 10px;
+    right: 10px;
+    flex-direction: column;
+    gap: 10px;
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .bloco-botoes button {
+    width: 100%;
+  }
+
+  /* Projetos */
+  .projeto {
+    width: 90%;
+    margin: 50px auto;
+  }
+}
